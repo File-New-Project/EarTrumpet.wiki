@@ -1,6 +1,6 @@
 # Symptom
 
-Upon launching a desktop app downloaded from the Store (e.g. [EarTrumpet](https://www.microsoft.com/en-us/store/p/eartrumpet/9nblggh516xp)), Windows may stop working and display error KERNEL_SECURITY_CHECK_ERROR.
+Upon launching a desktop app downloaded from the Store (e.g. [EarTrumpet](https://www.microsoft.com/en-us/store/p/eartrumpet/9nblggh516xp)), Windows may stop working and display KERNEL_SECURITY_CHECK_ERROR.
 
 ![kernel_security_check_error](https://cloud.githubusercontent.com/assets/475132/19028786/ddcf4eda-88f4-11e6-8386-ec9c9f43a2a2.jpg)
 
