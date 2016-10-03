@@ -6,7 +6,9 @@ Upon launching a desktop app downloaded from the Store (e.g. [EarTrumpet](https:
 
 # Cause
 
-This occurs due to a design flaw in the registry redirection component of Windows. Specifically, it does not account for drivers that call [RtlQueryRegistryValues](msdn.microsoft.com/en-us/library/windows/hardware/ff562046.aspx) in an unsafe manner (sans the RTL_QUERY_REGISTRY_TYPECHECK flag).
+This occurs due to a design flaw in the registry redirection component of Windows.
+
+Specifically, it does not account for drivers that call [RtlQueryRegistryValues](msdn.microsoft.com/en-us/library/windows/hardware/ff562046.aspx) in an unsafe manner (sans the RTL_QUERY_REGISTRY_TYPECHECK flag).
 
 # Resolution
 
